@@ -21,7 +21,7 @@ extern "C"
 
 #define GM_LIST_VERSION_MAJOR 1
 #define GM_LIST_VERSION_MINOR 0
-#define GM_LIST_VERSION_PATCH 0
+#define GM_LIST_VERSION_PATCH 1
 
 #define LIST_POISON1 NULL
 #define LIST_POISON2 NULL
@@ -42,10 +42,10 @@ extern "C"
     })
 
 // 链表结构
-typedef struct gm_list_head
+typedef struct _gm_list_head_t
 {
-    struct gm_list_head *next;
-    struct gm_list_head *prev;
+    struct _gm_list_head_t *next;
+    struct _gm_list_head_t *prev;
 } gm_list_head_t;
 
 // 静态初始化一个链表头节点
